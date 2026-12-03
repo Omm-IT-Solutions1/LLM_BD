@@ -550,3 +550,10 @@ No new qualifying RFP saved: candidate keyword hits either lacked a confirmable 
 - https://www.mecknc.gov/finance/procurement/Pages/default.aspx
 - https://www.nyscr.ny.gov/login.cfm
 - https://www.californiabids.com/bid_opportunities/
+
+
+## 2026-12-03 Chrome pass additions
+
+- Cloudflare bot check on detail pages: every `*.bonfirehub.com` / `*.bonfirehub.ca` opportunity detail page (confirmed on habc.bonfirehub.com/opportunities/258230). List pages load, but issue dates are only on the detail pages, so Bonfire items cannot pass the date filter. Only a sample was individually tested.
+- Cloudflare bot check on whole listing: https://stillwater.ionwave.net/SourcingEvents.aspx?SourceType=1 and https://uiebid.ionwave.net/SourcingEvents.aspx?SourceType=1
+- BidNet Direct (https://www.bidnetdirect.com/public/solicitations/open): listing readable, but agency, solicitation number and description are locked behind registration. Records tagged "Matched (unconfirmed)".

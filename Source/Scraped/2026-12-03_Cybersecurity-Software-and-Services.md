@@ -1,0 +1,32 @@
+# Cybersecurity Software and Services
+
+#2026-12-03
+rfp name: Cybersecurity Software and Services
+
+- **RFP / Solicitation Number:** BidNet listing ID 444251916081 (agency solicitation number locked)
+- **Agency / Organization:** Not available (locked, registered members only)
+- **Posted Date:** 11/30/2026
+- **Issue / Start Date:** 11/30/2026
+- **End / Closing Date:** 12/24/2026
+- **Due Date:** 12/24/2026
+- **Question Submission Due Date:** Not available
+- **POC / Buyer:** Not available
+- **Location:** Texas
+- **Solicitation Type:** Not available (as listed on BidNet public search)
+- **Match Status:** Matched (unconfirmed — full detail page gated behind login/paid account)
+- **Matched Keywords:** IT Security Management Services; IT Services
+- **NAICS / NIGP / UNSPSC Codes:** Not available
+- **Source URL:** https://www.bidnetdirect.com/public/solicitations/open
+- **Retrieved:** 2026-12-03 (Chrome)
+
+## Description
+
+Title indicates cybersecurity software and services.
+
+## Relevance
+
+Matched on title/listing text against: IT Security Management Services; IT Services. Workable under the approved filters on a listing-level read; the detail page is locked behind registration, so scope and codes could not be confirmed.
+
+## Source
+
+- Official source: https://www.bidnetdirect.com/public/solicitations/open (listing ID 444251916081)

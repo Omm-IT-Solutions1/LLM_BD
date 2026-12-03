@@ -104,7 +104,8 @@ Use **case-insensitive matching**. Preserve the official wording when recording 
 9. A keyword match makes an RFPs, RFQs, RFSQs, IFBs, CRFQs **potentially relevant**, not automatically valid. Confirm that the keyword is actually related to the work being solicited.
 10. Beyond keyword/code matches, assess whether the bid/solicitation is actually **workable** against the approved filters — i.e. the described scope of work is something the filters are meant to capture (e.g. genuine IT services/staff augmentation/staffing/IT work), not just an incidental or passing mention. Note this assessment briefly in the saved record's Relevance section.
 11. If multiple keywords or codes match, record all materially relevant matches.
-12. Do not invent synonyms or broaden the keyword list unless the user explicitly changes the list.
+12. Do not invent synonyms or broaden the keyword list unless the user explicitly changes the list; the only exception is the word-variation rule in item 12a.
+12a. **Word-variation (near-match) rule:** if a keyword's core words are present in the text, count it as a match even with filler/extra words, different word order, plural/singular or verb forms, or punctuation between them (e.g. `Staffing` also matches "temporary staffing", "staffing agency", "staff augmentation services"; `Temporary Help Services` matches "temporary personnel/help"; `IT Services` matches "information technology support services"; `Consulting Services` matches "consultant services").
 13. If no approved keyword or relevant NAICS/NIGP/UNSPSC code matches the actual RFPs, RFQs, RFSQs, IFBs, CRFQs content, do not save it as a relevant RFPs, RFQs, RFSQs, IFBs, CRFQs.
 
 ## RFP Date Filter
@@ -311,7 +312,7 @@ Use the official source as the primary source. Keep the original RFP title and s
 1. Work only with URLs provided in the project files unless explicitly instructed otherwise.
 2. Do not modify `Main Database/` unless a separate instruction explicitly requires it.
 3. Do not modify unrelated files.
-4. Do not expand the keyword list without explicit approval.
+4. Do not expand the keyword list without explicit approval (word variations under Keyword Matching Rule 12a are not an expansion).
 5. Do not treat a keyword match in generic website text as an RFP match.
 6. Keep the research focused on RFP/solicitation opportunities relevant to the approved keyword list.
 

@@ -551,5 +551,11 @@ No new qualifying RFP saved: candidate keyword hits either lacked a confirmable 
 - https://www.nyscr.ny.gov/login.cfm
 - https://www.californiabids.com/bid_opportunities/
 
+## 2026-12-03 Chrome pass additions
+
+- Cloudflare bot check on detail pages: every `*.bonfirehub.com` / `*.bonfirehub.ca` opportunity detail page (confirmed on habc.bonfirehub.com/opportunities/258230). List pages load, but issue dates are only on the detail pages, so Bonfire items cannot pass the date filter. Only a sample was individually tested. **Update 2026-12-04:** detail pages do load after a real page navigation (wait ~6s), and the Open Date can then be read; bulk in-page fetches get rate-limited (HTTP 429), so read them one page at a time.
+- Cloudflare bot check on whole listing: https://stillwater.ionwave.net/SourcingEvents.aspx?SourceType=1 and https://uiebid.ionwave.net/SourcingEvents.aspx?SourceType=1
+- BidNet Direct (https://www.bidnetdirect.com/public/solicitations/open): listing readable, but agency, solicitation number and description are locked behind registration. Records tagged "Matched (unconfirmed)".
+
 ## 2026-12-04 Chrome pass additions
-Cloudflare bot-check ("Just a moment..." on /SourcingEvents.aspx?SourceType=1), not bypassed: brazosbid, davenport, dmschools, douglascountypurchasing, fayetteville-ar, gccisd, jocogov, lajoyaisd, leegov, lexingtoncounty, lrsd, miamiu-ohiousourcing, nevada (*.ionwave.net). Only a sample pattern was confirmed per host; all fell to the same interstitial.
+Cloudflare bot-check ("Just a moment..." on /SourcingEvents.aspx?SourceType=1) seen on first load: brazosbid, davenport, dmschools, douglascountypurchasing, fayetteville-ar, gccisd, jocogov, lajoyaisd, leegov, lexingtoncounty, lrsd, miamiu-ohiousourcing, nevada (*.ionwave.net). **Correction (later 12/04 pass):** these cleared on their own after waiting ~5-20s in a real tab and the listings were read; only supplier.ionwave.net (an error page, not a bid list) remains unusable.

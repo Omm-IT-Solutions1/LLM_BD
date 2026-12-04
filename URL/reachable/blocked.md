@@ -550,3 +550,6 @@ No new qualifying RFP saved: candidate keyword hits either lacked a confirmable 
 - https://www.mecknc.gov/finance/procurement/Pages/default.aspx
 - https://www.nyscr.ny.gov/login.cfm
 - https://www.californiabids.com/bid_opportunities/
+
+## 2026-12-04 Chrome pass additions
+Cloudflare bot-check ("Just a moment..." on /SourcingEvents.aspx?SourceType=1), not bypassed: brazosbid, davenport, dmschools, douglascountypurchasing, fayetteville-ar, gccisd, jocogov, lajoyaisd, leegov, lexingtoncounty, lrsd, miamiu-ohiousourcing, nevada (*.ionwave.net). Only a sample pattern was confirmed per host; all fell to the same interstitial.

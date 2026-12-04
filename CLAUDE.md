@@ -80,7 +80,27 @@ Use **case-insensitive matching**. Preserve the official wording when recording 
 32. Software Maintenance/Support
 33. Data Processing Services
 34. All Other Business Support Services
+35. Contingent Workforce Services
+36. Staff Augmentation Services
+37. Staff Supplementation Services
+38. Personnel Augmentation Services
+39. Recruitment Services
+40. Direct Hire Services
+41. Personnel Placement Services
+42. Temporary Employment Services
+43. Temporary Labor Services
+44. Workforce Solutions
+45. IT Resource Augmentation
+46. Personnel Services
 ```
+
+Keywords 35–46 were added on 2026-12-04 at the client's request. The client's other suggested phrases were already covered by existing keywords through the word-variation rule (12a) and are intentionally NOT listed separately, to avoid duplicates:
+
+- `Staffing` (#3) covers: IT Staffing Services, Temporary Staffing Services, Technical Staffing Services, Professional Staffing Services, Information Technology Staffing, IT Contingency Staffing Services, Contract Staffing Services, Personnel Staffing Services, On-Call Staffing Services, As-Needed Staffing Services, Supplemental Staffing Services, Temporary and Permanent Staffing Services, Information Technology Consulting and Staffing Services.
+- `Temporary Help Services` (#29) covers: Temporary Personnel Services.
+- `IT Services` (#1) covers: IT Professional Services, IT Personnel Services.
+- `Recruitment Services` (#39) and `Personnel Placement Services` (#41) cover: Employment and Recruitment Services, Staff Recruitment and Placement Services.
+- `Personnel Services` (#46) covers: Contract Personnel Services, Technical and Professional Personnel Services.
 
 ### Keyword Matching Rules
 

@@ -599,3 +599,6 @@ PlanetBids (vendors.planetbids.com / pbsystem.planetbids.com) shows a "Let's con
 - https://vendors.planetbids.com/portal/68007/bo/bo-search
 - https://vendors.planetbids.com/portal/76708/bo/bo-search
 - https://vendors.planetbids.com/portal/77636/bo/bo-search
+
+## 2026-12-07 Chrome pass additions
+Cloudflare block ("Attention Required!" page, no bid content readable): https://www.mecknc.gov/finance/procurement/Pages/default.aspx

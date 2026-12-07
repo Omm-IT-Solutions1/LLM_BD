@@ -559,3 +559,43 @@ No new qualifying RFP saved: candidate keyword hits either lacked a confirmable 
 
 ## 2026-12-04 Chrome pass additions
 Cloudflare bot-check ("Just a moment..." on /SourcingEvents.aspx?SourceType=1) seen on first load: brazosbid, davenport, dmschools, douglascountypurchasing, fayetteville-ar, gccisd, jocogov, lajoyaisd, leegov, lexingtoncounty, lrsd, miamiu-ohiousourcing, nevada (*.ionwave.net). **Correction (later 12/04 pass):** these cleared on their own after waiting ~5-20s in a real tab and the listings were read; only supplier.ionwave.net (an error page, not a bid list) remains unusable.
+
+## 2026-12-07 Chrome pass: PlanetBids blank page after human check
+PlanetBids (vendors.planetbids.com / pbsystem.planetbids.com) shows a "Let's confirm you are human" gate; after the user completed it the portal still rendered a blank page (data requests fail with "Failed to fetch"), also blank in the user's own Chrome. Tested portals 14599 and 13821; the rest of the family is recorded here on that basis and was not individually tested.
+- https://pbsystem.planetbids.com/portal/13821/bo/bo-search
+- https://pbsystem.planetbids.com/portal/13982/bo/bo-search
+- https://vendors.planetbids.com/portal/14599/bo/bo-search
+- https://vendors.planetbids.com/portal/15300/bo/bo-search
+- https://vendors.planetbids.com/portal/15381/bo/bo-search
+- https://vendors.planetbids.com/portal/16151/bo/bo-search
+- https://vendors.planetbids.com/portal/16725/bo/bo-search
+- https://vendors.planetbids.com/portal/17950/bo/bo-search
+- https://vendors.planetbids.com/portal/20134/bo/bo-search
+- https://vendors.planetbids.com/portal/20136/bo/bo-search
+- https://vendors.planetbids.com/portal/20314/bo/bo-search
+- https://vendors.planetbids.com/portal/22078/bo/bo-search
+- https://vendors.planetbids.com/portal/22576/bo/bo-search
+- https://vendors.planetbids.com/portal/23532/bo/bo-search
+- https://vendors.planetbids.com/portal/23758/bo/bo-search
+- https://vendors.planetbids.com/portal/24103/bo/bo-search
+- https://vendors.planetbids.com/portal/24660/bo/bo-search
+- https://vendors.planetbids.com/portal/24661/bo/bo-search
+- https://vendors.planetbids.com/portal/27996/bo/bo-search
+- https://vendors.planetbids.com/portal/28789/bo/bo-search
+- https://vendors.planetbids.com/portal/29744/bo/bo-search
+- https://vendors.planetbids.com/portal/32621/bo/bo-search
+- https://vendors.planetbids.com/portal/39475/bo/bo-search
+- https://vendors.planetbids.com/portal/39495/bo/bo-search
+- https://vendors.planetbids.com/portal/39501/bo/bo-search
+- https://vendors.planetbids.com/portal/43728/bo/bo-search
+- https://vendors.planetbids.com/portal/45619/bo/bo-search
+- https://vendors.planetbids.com/portal/49906/bo/bo-search
+- https://vendors.planetbids.com/portal/53010/bo/bo-search
+- https://vendors.planetbids.com/portal/59724/bo/bo-search
+- https://vendors.planetbids.com/portal/62287/bo/bo-search
+- https://vendors.planetbids.com/portal/64863/bo/bo-search
+- https://vendors.planetbids.com/portal/65292/bo/bo-search
+- https://vendors.planetbids.com/portal/65844/bo/bo-search
+- https://vendors.planetbids.com/portal/68007/bo/bo-search
+- https://vendors.planetbids.com/portal/76708/bo/bo-search
+- https://vendors.planetbids.com/portal/77636/bo/bo-search

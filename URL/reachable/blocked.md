@@ -602,3 +602,7 @@ PlanetBids (vendors.planetbids.com / pbsystem.planetbids.com) shows a "Let's con
 
 ## 2026-12-07 Chrome pass additions
 Cloudflare block ("Attention Required!" page, no bid content readable): https://www.mecknc.gov/finance/procurement/Pages/default.aspx
+
+## 2026-12-07/08 Chrome pass additions
+Login required (myHawaii SSO; no public bid list): https://hiepro.ehawaii.gov/
+OregonBuys (https://oregonbuys.gov/bso/) open-bid list is public but shows no issue/posted date, so findings could not be date-filtered; detail pages not opened.

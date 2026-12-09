@@ -7,8 +7,8 @@ rfp name: Case Management and Incident Reporting
 - **Agency / Organization:** Purchasing (Lonestar IonWave portal)
 - **Posted Date:** 2026-11-18
 - **Issue / Start Date:** 2026-11-18
-- **End / Closing Date:** 2026-12-08
-- **Due Date:** 2026-12-08
+- **End / Closing Date:** 2026-12-15 3:00 PM CT (extended by Addendum 1; originally 2026-12-08)
+- **Due Date:** 2026-12-15 3:00 PM CT (extended by Addendum 1; originally 2026-12-08)
 - **Question Submission Due Date:** Not available
 - **POC / Buyer:** Not available
 - **Location:** Texas
@@ -26,6 +26,10 @@ Case Management and Incident Reporting RFP; listing-level only.
 ## Relevance
 
 Case management / incident reporting system is a software solution; Matched (unconfirmed detail) on IT scope.
+
+## Addendum Update (2026-12-09)
+
+- Past-Due Addendum Watch: the portal listing now shows the bid as "26-10-04 Addendum 1" with a revised closing date of 12/15/2026 3:00 PM CT. Addendum posting date is not shown on the listing.
 
 ## Source
 

@@ -606,3 +606,13 @@ Cloudflare block ("Attention Required!" page, no bid content readable): https://
 ## 2026-12-07/08 Chrome pass additions
 Login required (myHawaii SSO; no public bid list): https://hiepro.ehawaii.gov/
 OregonBuys (https://oregonbuys.gov/bso/) open-bid list is public but shows no issue/posted date, so findings could not be date-filtered; detail pages not opened.
+
+## 2026-12-09 Chrome pass additions
+
+### Reachable but listing shows no issue/available date (date filter cannot be confirmed, nothing saved)
+- https://www.commbuys.com/bso/ (open bid list shows opening date only; 860 open bids)
+- https://www.bidbuy.illinois.gov/bso/ (open bid list shows opening date only; 139 open bids)
+- https://lakeworthbeachfl.bidsandtenders.net/Module/Tenders/en/Home/BidsHomepage (shows closing date only)
+
+### Cloudflare/WAF block
+- https://hamiltoncountyohio.gob2g.com/?TN=hamiltoncountyohio (403 Forbidden)

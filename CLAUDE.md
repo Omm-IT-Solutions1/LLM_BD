@@ -354,7 +354,7 @@ akul.kaushal@ommincorp.com
 ### Email Rules
 
 1. Send every verified finding that passed the date filter — Matched and Unmatched alike. Do not email null, empty, placeholder, or inaccessible-page results; those are not findings.
-2. Include the RFP name, date, issue/start date, end/closing date, Match Status, matched keywords (or `None` when Unmatched), key details, and source URL for each finding.
+2. Include the RFP name, solicitation number (exactly as saved in the record's `RFP / Solicitation Number` field, or `Not available` when the portal publishes none; add it as a "Solicitation #" column in every table), date, issue/start date, end/closing date, Match Status, matched keywords (or `None` when Unmatched), key details, and source URL for each finding.
 3. Organize the email into two clearly labeled sections — Matched and Unmatched — so the reader can immediately tell which is which; do not interleave them.
 4. If there are no non-null findings at all, do not send an empty findings email; report that no qualifying findings were found.
 5. Use the configured mail integration/recipient named `configured_mail`.
@@ -368,7 +368,7 @@ akul.kaushal@ommincorp.com
 ```mail format
 RFP Name — [Matched | Unmatched]
 - Source: <source_link>
-  | Rfp Title | Date | Issue/Start Date | End/Closing Date |
+  | Rfp Title | Solicitation # | Date | Issue/Start Date | End/Closing Date |
 ```
 
 ## Completion Checklist

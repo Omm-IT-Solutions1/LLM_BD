@@ -1,0 +1,32 @@
+# Mobile Mapping Equipment
+
+#2026-12-11
+rfp name: Mobile Mapping Equipment
+
+- **RFP / Solicitation Number:** 6100067152
+- **Agency / Organization:** Department of Corrections
+- **Posted Date:** 2026-12-09
+- **Issue / Start Date:** 2026-12-09
+- **End / Closing Date:** 2026-12-22
+- **Due Date:** 2026-12-22
+- **Question Submission Due Date:** Not available
+- **POC / Buyer:** Not available
+- **Location:** Erie County, PA
+- **Solicitation Type:** PA eMarketplace IFB
+- **Match Status:** Unmatched
+- **Matched Keywords:** None
+- **NAICS / NIGP / UNSPSC Codes:** Not available
+- **Source URL:** https://www.emarketplace.state.pa.us/Search.aspx
+- **Retrieved:** 2026-12-11 (local)
+
+## Description
+
+PA eMarketplace listing (posted 12/10/2026); no approved keyword applies to the listed scope.
+
+## Relevance
+
+PA eMarketplace listing (posted 12/10/2026); no approved keyword applies to the listed scope. No approved IT, staffing or consulting keyword genuinely applies from the listing.
+
+## Source
+
+- Official source: https://www.emarketplace.state.pa.us/Search.aspx

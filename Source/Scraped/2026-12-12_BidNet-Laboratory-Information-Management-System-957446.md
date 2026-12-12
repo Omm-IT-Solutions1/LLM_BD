@@ -1,0 +1,32 @@
+# Laboratory Information Management System
+
+#2026-12-12
+rfp name: Laboratory Information Management System
+
+- **RFP / Solicitation Number:** BidNet 444263957446
+- **Agency / Organization:** Not available (detail page gated)
+- **Posted Date:** 12/11/2026
+- **Issue / Start Date:** 12/11/2026
+- **End / Closing Date:** 02/02/2027
+- **Due Date:** 02/02/2027
+- **Question Submission Due Date:** Not available
+- **POC / Buyer:** Not available
+- **Location:** Kansas
+- **Solicitation Type:** Bid (BidNet Direct)
+- **Match Status:** Matched (unconfirmed — full detail page gated behind login/paid account)
+- **Matched Keywords:** Information Technology; Software Maintenance/Support
+- **NAICS / NIGP / UNSPSC Codes:** Not available
+- **Source URL:** https://www.bidnetdirect.com/solicitations/open-bids
+- **Retrieved:** 2026-12-12 (local)
+
+## Description
+
+Laboratory Information Management System — Kansas. Published 12/11/2026, closing 02/02/2027 (BidNet Direct open-bids listing).
+
+## Relevance
+
+Listing text matches approved keyword(s): Information Technology; Software Maintenance/Support. LIMS software system. Full detail page is login-gated, so workability is judged from the listing title only.
+
+## Source
+
+- Official source: https://www.bidnetdirect.com/solicitations/open-bids

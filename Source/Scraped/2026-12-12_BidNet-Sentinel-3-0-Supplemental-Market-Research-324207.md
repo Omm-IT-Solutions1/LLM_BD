@@ -3,8 +3,8 @@
 #2026-12-12
 rfp name: Sentinel 3.0 - Supplemental Market Research
 
-- **RFP / Solicitation Number:** 2729324207
-- **Agency / Organization:** Not available
+- **RFP / Solicitation Number:** BidNet 2729324207
+- **Agency / Organization:** Not available (detail page gated)
 - **Posted Date:** 12/11/2026
 - **Issue / Start Date:** 12/11/2026
 - **End / Closing Date:** 01/05/2027

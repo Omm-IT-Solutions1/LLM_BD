@@ -7,8 +7,8 @@ rfp name: RFP for 2027 Additional Professional 26-04
 - **Agency / Organization:** Not available
 - **Posted Date:** 12/11/2026
 - **Issue / Start Date:** 12/11/2026
-- **End / Closing Date:** 12/22/2026|
-- **Due Date:** 12/22/2026|
+- **End / Closing Date:** 12/22/2026
+- **Due Date:** 12/22/2026
 - **Question Submission Due Date:** Not available
 - **POC / Buyer:** Not available
 - **Location:** New Jersey
@@ -21,7 +21,7 @@ rfp name: RFP for 2027 Additional Professional 26-04
 
 ## Description
 
-RFP for 2027 Additional Professional 26-04 — New Jersey. Published 12/11/2026, closing 12/22/2026| (listing on http://www.morriscountybidsystem.com/).
+RFP for 2027 Additional Professional 26-04 — New Jersey. Published 12/11/2026, closing 12/22/2026 (listing on http://www.morriscountybidsystem.com/).
 
 ## Relevance
 

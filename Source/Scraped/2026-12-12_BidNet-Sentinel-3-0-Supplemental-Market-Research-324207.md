@@ -12,21 +12,21 @@ rfp name: Sentinel 3.0 - Supplemental Market Research
 - **Question Submission Due Date:** Not available
 - **POC / Buyer:** Not available
 - **Location:** Maryland
-- **Solicitation Type:** Bid (BidNet Direct)
-- **Match Status:** Matched (unconfirmed — full detail page gated behind login/paid account)
-- **Matched Keywords:** Data Research and Analytics
+- **Solicitation Type:** Bid (aggregator listing)
+- **Match Status:** Unmatched
+- **Matched Keywords:** None
 - **NAICS / NIGP / UNSPSC Codes:** Not available
-- **Source URL:** https://www.bidnetdirect.com/solicitations/open-bids
-- **Retrieved:** 2026-12-12 (local)
+- **Source URL:** https://www.bidnetdirect.com/public/solicitations/open
+- **Retrieved:** 2026-12-12 (UTC)
 
 ## Description
 
-Sentinel 3.0 - Supplemental Market Research — Maryland. Published 12/11/2026, closing 01/05/2027 (BidNet Direct open-bids listing).
+Sentinel 3.0 - Supplemental Market Research — Maryland. Published 12/11/2026, closing 01/05/2027 (listing on https://www.bidnetdirect.com/public/solicitations/open).
 
 ## Relevance
 
-Listing text matches approved keyword(s): Data Research and Analytics. Market research for a data/analytics program; judged from title. Full detail page is login-gated, so workability is judged from the listing title only.
+Listing title/category indicates work (supplies, parts, construction, legal, medical or other non-IT services) that does not genuinely fall under any approved keyword; judged out of scope from the available listing text. Detail page not accessible for further scope.
 
 ## Source
 
-- Official source: https://www.bidnetdirect.com/solicitations/open-bids
+- Official source: https://www.bidnetdirect.com/public/solicitations/open

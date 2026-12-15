@@ -1,0 +1,32 @@
+# RFQ DESIGN-BUILD FIRM
+
+#2026-12-15
+rfp name: RFQ DESIGN-BUILD FIRM
+
+- **RFP / Solicitation Number:** RFQ-2026-12-DESIGN-BUILD
+- **Agency / Organization:** Not available (agency shown only as a member number on the listing)
+- **Posted Date:** 2026-12-14
+- **Issue / Start Date:** 2026-12-14
+- **End / Closing Date:** 2027-01-08
+- **Due Date:** 2027-01-08
+- **Question Submission Due Date:** Not available
+- **POC / Buyer:** Not available
+- **Location:** Texas
+- **Solicitation Type:** Texas ESBD solicitation
+- **Match Status:** Unmatched
+- **Matched Keywords:** None
+- **NAICS / NIGP / UNSPSC Codes:** Not available
+- **Source URL:** https://www.txsmartbuy.gov/esbd
+- **Retrieved:** 2026-12-15 (local)
+
+## Description
+
+Texas ESBD listing; no approved keyword applies to the listed scope (judged from listing title).
+
+## Relevance
+
+Texas ESBD listing; no approved keyword applies to the listed scope (judged from listing title). No approved IT, staffing or consulting keyword genuinely applies from the listing.
+
+## Source
+
+- Official source: https://www.txsmartbuy.gov/esbd
